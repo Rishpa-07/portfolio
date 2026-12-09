@@ -1,0 +1,513 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Rishpa | My Little Universe</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Special+Elite&family=Space+Grotesk:wght@400;500;600;700&family=Caveat:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+
+<!-- BACKGROUND DECORATION -->
+<div class="grain"></div>
+
+<!-- FLOATING MENU -->
+<nav class="floating-menu">
+    <button class="menu-toggle" onclick="toggleMenu()">☰ MENU</button>
+
+    <div class="menu-links" id="menuLinks">
+        <a href="#home" onclick="closeMenu()">Home</a>
+        <a href="#interests" onclick="closeMenu()">Interests</a>
+        <a href="#skills" onclick="closeMenu()">Skills</a>
+        <a href="#contact" onclick="closeMenu()">Contact</a>
+    </div>
+</nav>
+
+<!-- ================= HOME PAGE ================= -->
+
+<section class="page home" id="home">
+
+    <div class="home-top">
+        <span class="tag">PORTFOLIO / 2026</span>
+        <span class="tag">A LITTLE BIT OF EVERYTHING</span>
+    </div>
+
+    <div class="home-content">
+
+        <div class="home-text">
+            <p class="handwriting red">Welcome to</p>
+
+            <h1>MY LITTLE<br>
+                <span>UNIVERSE</span>
+            </h1>
+
+            <h2>Hi, I'm Rishpa.</h2>
+
+            <p class="intro">
+                An engineer by degree,<br>
+                an artist by instinct.
+            </p>
+
+            <p class="about-short">
+                I speak  a little in code,a little in poetry,and a lot through the things i love.Collecting moments,creating meaning,and making sense of this beautiful mess called life
+            </p>
+
+            <a href="#interests" class="main-button">
+                EXPLORE MY WORLD ↗
+            </a>
+        </div>
+
+        <div class="home-photo-area">
+
+            <div class="sticker sticker-top">THIS IS ME!</div>
+
+            <div class="polaroid hero-polaroid">
+                <img src="images/my-photo.jpg" alt="My portrait">
+                <p>Somewhere between dreams & reality.</p>
+            </div>
+
+            <span class="scribble">✳</span>
+            <span class="handwriting photo-caption">Just a girl<br>with a universe<br>inside her head.</span>
+
+        </div>
+
+    </div>
+
+    <div class="home-bottom">
+        <span>ENGINEERING STUDENT</span>
+        <span>CREATIVE SOUL</span>
+        <span>WORK IN PROGRESS ♡</span>
+    </div>
+
+</section>
+
+<!-- ================= INTERESTS PAGE ================= -->
+
+<section class="page interests" id="interests">
+
+    <div class="section-heading">
+        <p class="handwriting red">Things that make me, me.</p>
+        <h1>MY <span>INTERESTS</span></h1>
+        <p class="section-description">
+            A collection of little obsessions, big feelings,
+            and things I could talk about forever.
+        </p>
+    </div>
+
+    <!-- MOVIES -->
+    <div class="interest-section" id="movies">
+
+        <div class="category-heading">
+            <span class="number">01</span>
+            <h2>THE CINEPHILE</h2>
+            <span class="handwriting">I live a thousand lives through cinema.</span>
+        </div>
+
+        <div class="poster-grid five-grid">
+
+            <div class="poster">
+                <img src="images/movie1.jpg" alt="Favorite movie poster 1">
+                <p>MY FAVORITE FILM #01</p>
+            </div>
+
+            <div class="poster">
+                <img src="images/movie2.jpg" alt="Favorite movie poster 2">
+                <p>MY FAVORITE FILM #02</p>
+            </div>
+
+            <div class="poster">
+                <img src="images/movie3.jpg" alt="Favorite movie poster 3">
+                <p>MY FAVORITE FILM #03</p>
+            </div>
+
+            <div class="poster">
+                <img src="images/movie4.jpg" alt="Favorite movie poster 4">
+                <p>MY FAVORITE FILM #04</p>
+            </div>
+
+            <div class="poster">
+                <img src="images/movie5.jpg" alt="Favorite movie poster 5">
+                <p>MY FAVORITE FILM #05</p>
+            </div>
+
+        </div>
+
+        <div class="actor-area">
+            <h3>THE ACTORS I ADORE</h3>
+
+            <div class="actor-grid">
+
+                <div class="actor">
+                    <img src="images/actor1.jpg" alt="Favorite actor 1">
+                    <p>ACTOR #01</p>
+                </div>
+
+                <div class="actor">
+                    <img src="images/actor2.jpg" alt="Favorite actor 2">
+                    <p>ACTOR #02</p>
+                </div>
+
+                <div class="actor">
+                    <img src="images/actor3.jpg" alt="Favorite actor 3">
+                    <p>ACTOR #03</p>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+    <!-- MUSIC -->
+    <div class="interest-section music-section" id="music">
+
+        <div class="category-heading">
+            <span class="number">02</span>
+            <h2>THE MUSIC ADDICT</h2>
+            <span class="handwriting">Some feelings sound better as songs.</span>
+        </div>
+
+        <div class="music-card">
+
+            <div class="music-left">
+                <span class="music-symbol">♫</span>
+                <p class="small-label">MY MUSICAL UNIVERSE</p>
+                <h3>ON<br>REPEAT.</h3>
+                <p>My comfort songs, my favorite artists, my entire personality in a playlist.</p>
+            </div>
+
+            <div class="music-right">
+
+                <p>SPOTIFY USERNAME</p>
+                <h3>rishpa.07</h3>
+
+                <!-- Replace the link below with your Spotify profile URL -->
+                <a href="https://open.spotify.com/user/31mmavgy2ma5m35zou3grepuj7hq?si=wEk8BMTNSxyLYfTNZTJiHA&utm_source=copy-link&sci=spotify%3Acard-config%3A7cMYnQ0VTIBLfKus2batAy" target="_blank" class="music-button">
+                    MY SPOTIFY ↗
+                </a>
+
+                <p class="playlist-label">MY ON REPEAT PLAYLIST</p>
+
+                <!-- Replace the link below with your On Repeat playlist URL -->
+                <a href="https://open.spotify.com/playlist/30CeNaMalJwsFQjcbwXwLr?si=ng8HW9b6Trab0gPNkvHB5A&utm_source=copy-link&pt=b596e1bb785154bea74dfc865425a20f&pi=vbjoEmLOSL6Gb&sci=spotify%3Acard-config%3A7O7mjj5q9i7XDlrenZrnAZ" target="_blank" class="playlist-button">
+                    ♫ LISTEN TO MY ON REPEAT
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- POETRY -->
+    <div class="interest-section" id="poetry">
+
+        <div class="category-heading">
+            <span class="number">03</span>
+            <h2>THE WRITER</h2>
+            <span class="handwriting">Things I couldn't say, so I wrote instead.</span>
+        </div>
+
+        <p class="poetry-intro">
+            A little collection of my words, thoughts,
+            heartbreaks, healing, and everything in between.
+        </p>
+
+        <div class="poetry-grid">
+
+            <a href="https://www.instagram.com/p/DgXCGOpCQXv/?knvt=MThueDR1OGd3eWptOA==" target="_blank">
+              <img src="images/poem1.jpg" alt="Not ur fvrt shade">
+            </a>
+            <a href="https://www.instagram.com/reel/DaXKrSPyiCq/?hvrq=MXJ4aHE1bDdkNHc4aA==" target="_blank">
+              <img src="images/poem2.jpg" alt="Before lyf happened">
+            </a>
+            <a href="https://www.instagram.com/p/DdJ_jkyE9ZX/?gwpx=MTQxemV3OWV3MmhxcQ==" target="_blank">
+              <img src="images/poem3.jpg" alt="Running from myself">
+            </a>
+            <a href="https://www.instagram.com/p/DcjZHdXEweB/?hvrq=MTl6eml0YTNxdnd0OA==" target="_blank">
+              <img src="images/poem4.jpg" alt="Emptiness">
+            </a>
+            <a href="https://www.instagram.com/reel/DN8yG_gE5Rp/?avpt=a2t6ODFmd3lmb3Fl" target="_blank">
+              <img src="images/poem5.jpg" alt="Unsent letters">
+            </a>
+            <a href="https://www.instagram.com/reel/DMV1RMMTrvp/?evlk=MWxnaTBpaWVnaHYxOQ==" target="_blank">  
+              <img src="images/poem6.jpg" alt="What if?">
+            </a>
+
+        </div>
+
+        <p class="handwriting poetry-end">
+            Every poem is a piece of me. ♡
+        </p>
+
+    </div>
+
+    <!-- BOOKS -->
+    <div class="interest-section" id="books">
+
+        <div class="category-heading">
+            <span class="number">04</span>
+            <h2>THE READER</h2>
+            <span class="handwriting">Books are little portals to other worlds.</span>
+        </div>
+
+        <div class="book-grid">
+
+            <div class="book">
+                <img src="images/book1.jpg" alt="Favorite book 1">
+                <p>BOOK #01</p>
+            </div>
+
+            <div class="book">
+                <img src="images/book2.jpg" alt="Favorite book 2">
+                <p>BOOK #02</p>
+            </div>
+
+            <div class="book">
+                <img src="images/book3.jpg" alt="Favorite book 3">
+                <p>BOOK #03</p>
+            </div>
+
+            <div class="book">
+                <img src="images/book4.jpg" alt="Favorite book 4">
+                <p>BOOK #04</p>
+            </div>
+
+            <div class="book">
+                <img src="images/book5.jpg" alt="Favorite book 5">
+                <p>BOOK #05</p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- SKY PHOTOGRAPHY -->
+    <div class="interest-section" id="sky">
+
+        <div class="category-heading">
+            <span class="number">05</span>
+            <h2>THE SKY COLLECTOR</h2>
+            <span class="handwriting">I look up when the world feels too loud.</span>
+        </div>
+
+        <div class="sky-grid">
+
+            <div class="sky-photo sky-large">
+                <img src="images/sky1.jpg" alt="Sky photograph 1">
+                <span>01 / A LITTLE PIECE OF HEAVEN</span>
+            </div>
+
+            <div class="sky-photo">
+                <img src="images/sky2.jpg" alt="Sky photograph 2">
+                <span>02 / CLOUD DIARIES</span>
+            </div>
+
+            <div class="sky-photo">
+                <img src="images/sky3.jpg" alt="Sky photograph 3">
+                <span>03 / GOLDEN HOURS</span>
+            </div>
+
+            <div class="sky-photo">
+                <img src="images/sky4.jpg" alt="Sky photograph 4">
+                <span>04 / SOMEWHERE ABOVE</span>
+            </div>
+
+            <div class="sky-photo">
+                <img src="images/sky5.jpg" alt="Sky photograph 5">
+                <span>05 / THE SKY, ALWAYS</span>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- OTHER INTERESTS -->
+    <div class="interest-section mini-interests">
+
+        <div class="mini-card">
+            <span class="handwriting">Still learning...</span>
+            <h2>THE GUITARIST</h2>
+            <p>Six strings, a thousand songs, and a beginner's heart.</p>
+            <span class="doodle">♫ ♬</span>
+        </div>
+
+        <div class="mini-card">
+            <span class="handwriting">New obsession unlocked.</span>
+            <h2>CALISTHENICS</h2>
+            <p>Learning to be stronger, one move at a time.</p>
+            <span class="doodle">✳</span>
+        </div>
+
+    </div>
+
+    <div class="next-page">
+        <a href="#skills" class="main-button">NEXT PAGE — MY SKILLS ↗</a>
+    </div>
+
+</section>
+
+<!-- ================= SKILLS PAGE ================= -->
+
+<section class="page skills-page" id="skills">
+
+    <div class="section-heading">
+        <p class="handwriting red">Things I know. Things I'm learning.</p>
+        <h1>MY <span>SKILLS</span></h1>
+        <p class="section-description">
+            A curious mind is always a work in progress.
+        </p>
+    </div>
+
+    <div class="skills-layout">
+
+        <div class="skills-card">
+
+            <p class="small-label">TECHNICAL SKILLS</p>
+
+            <div class="skill">
+                <span>JAVA</span>
+                <div class="skill-line"><div style="width:65%"></div></div>
+            </div>
+
+            <div class="skill">
+                <span>C PROGRAMMING</span>
+                <div class="skill-line"><div style="width:65%"></div></div>
+            </div>
+
+            <div class="skill">
+                <span>HTML</span>
+                <div class="skill-line"><div style="width:85%"></div></div>
+            </div>
+
+            <div class="skill">
+                <span>CSS</span>
+                <div class="skill-line"><div style="width:85%"></div></div>
+            </div>
+
+            <div class="skill">
+                <span>Javascript</span>
+                <div class="skill-line"><div style="width:70%"></div></div>
+            </div>
+
+            <div class="skill">
+                <span>SQL</span>
+                <div class="skill-line"><div style="width:60%"></div></div>
+            </div>
+
+            <div class="skill">
+                <span>CONTENT WRITING</span>
+                <div class="skill-line"><div style="width:88%"></div></div>
+            </div>
+
+            <div class="skill">
+                <span>COMMUNICATION</span>
+                <div class="skill-line"><div style="width:89%"></div></div>
+            </div>
+
+            <div class="skill">
+                <span>ADOBE PREMIERE PRO</span>
+                <div class="skill-line"><div style="width:45%"></div></div>
+            </div>
+
+        </div>
+
+        <div class="skills-note">
+
+            <div class="tape"></div>
+
+            <p class="handwriting">A note to self:</p>
+
+            <h2>I DON'T NEED TO KNOW EVERYTHING.</h2>
+
+            <p>
+                I just need to stay curious,
+                keep creating, and never stop learning.
+            </p>
+
+            <span class="handwriting red">One step at a time. ♡</span>
+
+        </div>
+
+    </div>
+
+    <div class="next-page">
+        <a href="#contact" class="main-button">NEXT PAGE — SAY HELLO ↗</a>
+    </div>
+
+</section>
+
+<!-- ================= CONTACT PAGE ================= -->
+
+<section class="page contact-page" id="contact">
+
+    <div class="contact-content">
+
+        <p class="handwriting red">If you made it this far...</p>
+
+        <h1>LET'S<br><span>CONNECT.</span></h1>
+
+        <p class="contact-description">
+            Got a story to share? A project to create?
+            Or just want to talk about movies, music,
+            or the sky?
+        </p>
+
+        <div class="contact-links">
+
+            <!-- Replace with your actual email -->
+            <a href="mailto:rishpa2007@gmail.com" class="contact-btn">
+                ✉ EMAIL ME
+            </a>
+
+            <!-- Replace YOUR_INSTAGRAM with your Instagram username -->
+            <a href="https://www.instagram.com/rishpaa._?knvt=MTFpd3ltYjdhb3g4cA==" target="_blank">
+                ◎ INSTAGRAM
+            </a>
+
+            
+
+        </div>
+
+        <div class="thank-you">
+
+            <p class="handwriting">And finally...</p>
+
+            <h2>THANKS FOR<br>EXPLORING MY<br>LITTLE UNIVERSE.</h2>
+
+            <p>— Rishpa ♡</p>
+
+        </div>
+
+        <a href="#home" class="main-button back-home">
+            ↖ BACK TO HOME
+        </a>
+
+    </div>
+
+    <div class="contact-decoration">
+        <span>✳</span>
+        <span>♡</span>
+        <span>♫</span>
+        <span>✷</span>
+    </div>
+
+</section>
+
+<footer>
+    MADE WITH CURIOSITY & A LITTLE CHAOS ♡
+    <br>
+    © 2026 RISHPA
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

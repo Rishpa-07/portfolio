@@ -1,0 +1,959 @@
+
+/* ================= GLOBAL STYLES ================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --black: #111111;
+    --dark: #1c1c1c;
+    --white: #f4efe6;
+    --red: #ff3434;
+    --grey: #888888;
+}
+
+body {
+    background: var(--black);
+    color: var(--white);
+    font-family: 'Space Grotesk', sans-serif;
+    overflow-x: hidden;
+}
+
+img {
+    width: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.page {
+    min-height: 100vh;
+    padding: 80px 8%;
+    position: relative;
+    border-bottom: 1px solid #444;
+}
+
+/* GRAIN EFFECT */
+
+.grain {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0.06;
+    z-index: 100;
+    background-image: url("https://www.transparenttextures.com/patterns/asfalt-dark.png");
+}
+
+/* ================= FLOATING MENU ================= */
+
+.floating-menu {
+    position: fixed;
+    top: 25px;
+    right: 30px;
+    z-index: 200;
+}
+
+.menu-toggle {
+    background: var(--red);
+    color: black;
+    border: 2px solid black;
+    padding: 12px 20px;
+    font-weight: bold;
+    box-shadow: 5px 5px 0 white;
+    transform: rotate(2deg);
+}
+
+.menu-links {
+    display: none;
+    margin-top: 15px;
+    background: var(--white);
+    color: black;
+    padding: 15px;
+    border: 2px solid black;
+    box-shadow: 5px 5px 0 var(--red);
+    transform: rotate(-2deg);
+}
+
+.menu-links.show {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.menu-links a {
+    font-weight: bold;
+    font-size: 14px;
+    text-transform: uppercase;
+}
+
+.menu-links a:hover {
+    color: var(--red);
+}
+
+/* ================= HOME PAGE ================= */
+
+.home {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow: hidden;
+    background:
+        radial-gradient(circle at 80% 30%, #292929 0, transparent 35%),
+        var(--black);
+}
+
+.home-top,
+.home-bottom {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #aaa;
+}
+
+.home-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+    padding: 60px 0;
+}
+
+.home-text {
+    flex: 1;
+    max-width: 600px;
+}
+
+.handwriting {
+    font-family: 'Caveat', cursive;
+    font-size: 28px;
+    transform: rotate(-3deg);
+    display: inline-block;
+}
+
+.red {
+    color: var(--red);
+}
+
+.home h1 {
+    font-family: 'Special Elite', cursive;
+    font-size: clamp(55px, 8vw, 110px);
+    line-height: 0.9;
+    margin: 20px 0;
+    letter-spacing: -4px;
+}
+
+.home h1 span {
+    color: var(--red);
+}
+
+.home h2 {
+    font-size: 28px;
+    margin: 30px 0 15px;
+}
+
+.intro {
+    font-size: 23px;
+    font-weight: bold;
+    line-height: 1.4;
+}
+
+.about-short {
+    max-width: 450px;
+    margin: 20px 0 30px;
+    color: #bbb;
+    line-height: 1.8;
+}
+
+.main-button {
+    display: inline-block;
+    padding: 15px 25px;
+    background: var(--red);
+    color: black;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    border: 2px solid black;
+    box-shadow: 6px 6px 0 var(--white);
+    transition: 0.3s;
+}
+
+.main-button:hover {
+    transform: translate(4px, 4px);
+    box-shadow: 2px 2px 0 var(--white);
+    background: var(--white);
+}
+
+.home-photo-area {
+    position: relative;
+    width: 350px;
+    flex-shrink: 0;
+}
+
+.polaroid {
+    background: var(--white);
+    padding: 15px 15px 35px;
+    color: black;
+    box-shadow: 8px 8px 0 var(--red);
+    transform: rotate(4deg);
+}
+
+.hero-polaroid img {
+    height: 400px;
+    object-fit: cover;
+}
+
+.hero-polaroid p {
+    text-align: center;
+    font-family: 'Caveat', cursive;
+    font-size: 23px;
+    margin-top: 15px;
+}
+
+.sticker {
+    position: absolute;
+    z-index: 2;
+    background: var(--red);
+    color: black;
+    padding: 10px;
+    font-weight: bold;
+    font-size: 12px;
+    border: 2px solid black;
+}
+
+.sticker-top {
+    top: -20px;
+    left: -30px;
+    transform: rotate(-12deg);
+}
+
+.scribble {
+    position: absolute;
+    right: -40px;
+    top: 20px;
+    font-size: 60px;
+    color: var(--red);
+}
+
+.photo-caption {
+    position: absolute;
+    top: 20px;
+    bottom: -36px;
+    left: -60px;
+    color: var(--red);
+    transform: rotate(-15deg);
+}
+
+/* ================= SECTION HEADINGS ================= */
+
+.section-heading {
+    margin-bottom: 70px;
+    max-width: 750px;
+}
+
+.section-heading h1 {
+    font-family: 'Special Elite', cursive;
+    font-size: clamp(45px, 7vw, 90px);
+    margin: 15px 0;
+}
+
+.section-heading h1 span {
+    color: var(--red);
+}
+
+.section-description {
+    color: #aaa;
+    line-height: 1.7;
+    max-width: 550px;
+}
+
+.interest-section {
+    margin: 100px 0;
+}
+
+.category-heading {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 35px;
+}
+
+.category-heading h2 {
+    font-size: clamp(25px, 4vw, 40px);
+    font-weight: bold;
+}
+
+.category-heading .number {
+    color: var(--red);
+    font-size: 20px;
+    border: 1px solid var(--red);
+    padding: 8px;
+}
+
+.category-heading .handwriting {
+    color: #aaa;
+}
+
+/* ================= MOVIE POSTERS ================= */
+
+.poster-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 20px;
+}
+
+.poster {
+    background: var(--white);
+    color: black;
+    padding: 8px 8px 15px;
+    transition: 0.3s;
+}
+
+.poster:nth-child(even) {
+    transform: rotate(2deg);
+}
+
+.poster:nth-child(odd) {
+    transform: rotate(-2deg);
+}
+
+.poster:hover {
+    transform: rotate(0) scale(1.05);
+    z-index: 2;
+}
+
+.poster img {
+    aspect-ratio: 2 / 3;
+}
+
+.poster p {
+    font-family: 'Special Elite', cursive;
+    text-align: center;
+    font-size: 11px;
+    margin-top: 10px;
+}
+
+/* ================= ACTORS ================= */
+
+.actor-area {
+    margin-top: 70px;
+}
+
+.actor-area h3 {
+    font-family: 'Special Elite', cursive;
+    margin-bottom: 25px;
+    color: var(--red);
+}
+
+.actor-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 200px);
+    gap: 30px;
+}
+
+.actor {
+    text-align: center;
+}
+
+.actor img {
+    aspect-ratio: 3 / 4;
+    filter: grayscale(100%);
+    border: 5px solid var(--white);
+    transition: 0.3s;
+}
+
+.actor img:hover {
+    filter: grayscale(0);
+    transform: rotate(3deg);
+}
+
+.actor p {
+    font-size: 12px;
+    margin-top: 10px;
+    letter-spacing: 2px;
+}
+
+/* ================= MUSIC ================= */
+
+.music-card {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    border: 2px solid var(--white);
+    background: #191919;
+    box-shadow: 10px 10px 0 var(--red);
+}
+
+.music-left {
+    padding: 50px;
+    background: var(--red);
+    color: black;
+}
+
+.music-symbol {
+    font-size: 80px;
+}
+
+.small-label {
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.music-left h3 {
+    font-family: 'Special Elite', cursive;
+    font-size: 70px;
+    line-height: 0.9;
+    margin: 25px 0;
+}
+
+.music-left p {
+    line-height: 1.6;
+}
+
+.music-right {
+    padding: 40px;
+}
+
+.music-right > p {
+    font-size: 12px;
+    color: #aaa;
+    letter-spacing: 2px;
+}
+
+.music-right h3 {
+    margin: 15px 0 30px;
+    word-break: break-word;
+}
+
+.music-button,
+.playlist-button {
+    display: inline-block;
+    border: 1px solid var(--white);
+    padding: 15px 20px;
+    margin-bottom: 35px;
+    transition: 0.3s;
+}
+
+.music-button:hover,
+.playlist-button:hover {
+    background: var(--red);
+    color: black;
+}
+
+.playlist-label {
+    margin-bottom: 15px;
+}
+
+/* ================= POETRY ================= */
+
+.poetry-intro {
+    color: #aaa;
+    margin-bottom: 35px;
+    max-width: 600px;
+    line-height: 1.7;
+}
+
+.poetry-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.poetry-grid img {
+    aspect-ratio: 3 / 4;
+    border: 1px solid #555;
+    transition: 0.3s;
+}
+
+.poetry-grid img:nth-child(odd) {
+    transform: rotate(-2deg);
+}
+
+.poetry-grid img:nth-child(even) {
+    transform: rotate(2deg);
+}
+
+.poetry-grid img:hover {
+    transform: scale(1.04) rotate(0);
+    border: 3px solid var(--red);
+}
+
+.poetry-intro,
+.poetry-end {
+    opacity: 1;
+    color: #ffffff;
+}
+
+.poetry-end {
+    margin-top: 30px;
+    color: var(--red);
+}
+
+/* ================= BOOKS ================= */
+
+.book-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 25px;
+}
+
+.book img {
+    aspect-ratio: 2 / 3;
+    box-shadow: 8px 8px 0 #444;
+    transition: 0.3s;
+}
+
+.book img:hover {
+    transform: translateY(-10px) rotate(-2deg);
+}
+
+.book p {
+    font-size: 12px;
+    margin-top: 15px;
+    color: #aaa;
+}
+
+/* ================= SKY PHOTOGRAPHY ================= */
+
+.sky-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+}
+
+.sky-photo {
+    position: relative;
+    border: 5px solid var(--white);
+    background: var(--white);
+    padding-bottom: 30px;
+    transition: 0.3s;
+}
+
+.sky-photo img {
+    height: 250px;
+}
+
+.sky-photo span {
+    display: block;
+    color: black;
+    font-size: 10px;
+    margin: 12px;
+    letter-spacing: 1px;
+}
+
+.sky-photo:hover {
+    transform: rotate(-2deg) scale(1.03);
+    z-index: 2;
+}
+
+.sky-large {
+    grid-column: span 2;
+}
+
+.sky-large img {
+    height: 350px;
+}
+
+/* ================= OTHER INTERESTS ================= */
+
+.mini-interests {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+.mini-card {
+    padding: 40px;
+    border: 1px dashed var(--white);
+    position: relative;
+    transform: rotate(-1deg);
+}
+
+.mini-card:nth-child(2) {
+    transform: rotate(2deg);
+    background: var(--red);
+    color: black;
+}
+
+.mini-card h2 {
+    font-family: 'Special Elite', cursive;
+    font-size: 30px;
+    margin: 20px 0;
+}
+
+.mini-card p {
+    line-height: 1.7;
+}
+
+.doodle {
+    display: block;
+    font-size: 35px;
+    margin-top: 20px;
+}
+
+/* ================= NEXT PAGE BUTTON ================= */
+
+.next-page {
+    text-align: center;
+    margin: 80px 0 30px;
+}
+
+/* ================= SKILLS ================= */
+
+.skills-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.skills-card {
+    padding: 40px;
+    border: 2px solid var(--white);
+    box-shadow: 10px 10px 0 var(--red);
+}
+
+.skills-card .small-label {
+    color: var(--red);
+    margin-bottom: 30px;
+}
+
+.skill {
+    margin-bottom: 25px;
+}
+
+.skill span {
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.skill-line {
+    height: 5px;
+    background: #444;
+    margin-top: 10px;
+}
+
+.skill-line div {
+    height: 100%;
+    background: var(--red);
+}
+
+.skills-note {
+    background: var(--white);
+    color: black;
+    padding: 50px;
+    position: relative;
+    transform: rotate(3deg);
+}
+
+.skills-note h2 {
+    font-family: 'Special Elite', cursive;
+    font-size: 35px;
+    margin: 30px 0;
+    line-height: 1.2;
+}
+
+.skills-note p {
+    line-height: 1.8;
+}
+
+.skills-note .handwriting {
+    font-size: 25px;
+}
+
+.tape {
+    width: 100px;
+    height: 25px;
+    background: #ff3434;
+    opacity: 0.7;
+    position: absolute;
+    top: -12px;
+    left: 40%;
+    transform: rotate(-10deg);
+}
+
+/* ================= CONTACT ================= */
+
+.contact-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    overflow: hidden;
+    background:
+        radial-gradient(circle at center, #252525 0, transparent 60%),
+        var(--black);
+}
+
+.contact-content {
+    max-width: 700px;
+    position: relative;
+    z-index: 2;
+}
+
+.contact-content h1 {
+    font-family: 'Special Elite', cursive;
+    font-size: clamp(60px, 10vw, 120px);
+    line-height: 0.9;
+    margin: 25px 0;
+}
+
+.contact-content h1 span {
+    color: var(--red);
+}
+
+.contact-description {
+    color: #aaa;
+    line-height: 1.8;
+    max-width: 500px;
+    margin: 30px auto;
+}
+
+.contact-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 40px 0;
+}
+
+.contact-links a {
+    padding: 15px 20px;
+    border: 1px solid var(--white);
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.contact-links a:hover {
+    background: var(--red);
+    color: black;
+}
+
+.thank-you {
+    margin: 80px 0 40px;
+    padding: 30px;
+    border: 1px dashed #555;
+    transform: rotate(-2deg);
+}
+
+.thank-you h2 {
+    font-family: 'Special Elite', cursive;
+    font-size: 35px;
+    line-height: 1.3;
+    margin: 25px 0;
+}
+
+.thank-you p:last-child {
+    font-family: 'Caveat', cursive;
+    font-size: 25px;
+    color: var(--red);
+}
+
+.contact-decoration span {
+    position: absolute;
+    font-size: 80px;
+    color: var(--red);
+    opacity: 0.5;
+}
+
+.contact-decoration span:nth-child(1) {
+    top: 10%;
+    left: 10%;
+}
+
+.contact-decoration span:nth-child(2) {
+    top: 30%;
+    right: 10%;
+}
+
+.contact-decoration span:nth-child(3) {
+    bottom: 15%;
+    left: 15%;
+}
+
+.contact-decoration span:nth-child(4) {
+    bottom: 10%;
+    right: 10%;
+}
+
+.back-home {
+    margin-top: 20px;
+}
+
+/* ================= FOOTER ================= */
+
+footer {
+    padding: 30px;
+    text-align: center;
+    color: #777;
+    font-size: 10px;
+    line-height: 2;
+    letter-spacing: 2px;
+}
+
+/* ================= RESPONSIVE DESIGN ================= */
+
+@media (max-width: 900px) {
+
+    .home-content {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .home-photo-area {
+        width: 280px;
+        margin: 30px auto;
+    }
+
+    .hero-polaroid img {
+        height: 320px;
+    }
+
+    .poster-grid,
+    .book-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .skills-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .actor-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .sky-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .sky-large {
+        grid-column: span 2;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .page {
+        padding: 70px 6%;
+    }
+
+    .home-top,
+    .home-bottom {
+        flex-wrap: wrap;
+        font-size: 9px;
+    }
+
+    .home h1 {
+        font-size: 55px;
+    }
+
+    .home-photo-area {
+        width: 230px;
+    }
+
+    .hero-polaroid img {
+        height: 270px;
+    }
+
+    .section-heading {
+        margin-bottom: 40px;
+    }
+
+    .interest-section {
+        margin: 65px 0;
+    }
+
+    .poster-grid,
+    .book-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .actor-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 12px;
+    }
+
+    .actor img {
+        border-width: 3px;
+    }
+
+    .music-card {
+        grid-template-columns: 1fr;
+    }
+
+    .music-left,
+    .music-right {
+        padding: 30px;
+    }
+
+    .music-left h3 {
+        font-size: 55px;
+    }
+
+    .poetry-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .sky-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .sky-large {
+        grid-column: span 1;
+    }
+
+    .sky-large img,
+    .sky-photo img {
+        height: 250px;
+    }
+
+    .mini-interests {
+        grid-template-columns: 1fr;
+    }
+
+    .skills-card,
+    .skills-note {
+        padding: 25px;
+    }
+
+    .skills-note h2 {
+        font-size: 27px;
+    }
+
+    .contact-content h1 {
+        font-size: 60px;
+    }
+
+    .thank-you h2 {
+        font-size: 27px;
+    }
+
+    .contact-links {
+        flex-direction: column;
+    }
+
+    .contact-links a {
+        width: 100%;
+    }
+
+    .floating-menu {
+        top: 15px;
+        right: 15px;
+    }
+}
